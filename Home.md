@@ -1,0 +1,2 @@
+# Welcome to the SEC-110-Tech-Journal wiki!
+Here I will keep track of my Labs and Notes from SEC-110, Network Fundamentals. Some of the materials here will likely be copied from my notes, online sources, textbooks, or other Champlain resources.
