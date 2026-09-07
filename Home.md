@@ -24,3 +24,44 @@ It takes considerably more effort to ensure security across the entirety of your
 
 
 ### Week 2
+Terms to Remember: 
+
+CIA Triad -> Confidentiality, Integrity, Availability
+
+APT -> Advanced Persistent Threat
+
+Confidentiality -> information isn't disclosed to unauthorized people
+
+Integrity -> information stays accurate and unmodified
+
+Availability -> information is accessible to authorized people
+
+Defense in Depth -> multiple layers of security so if one fails, another still stops the attack
+
+Threat -> anything that can exploit a vulnerability to obtain, damage, or destroy an asset
+
+Vulnerability -> a weakness that can be exploited or triggered by a threat
+
+Attack -> malicious activity that happens when a threat exploits a vulnerability
+
+Adversary -> a person, group, or government intending to do harm
+
+APT -> Advanced Persistent Threat (nation-state backed, in it for the long haul)
+
+Insider Threat -> someone with authorized access who misuses it
+
+
+***
+
+
+Adversary Motivations
+* Every attack falls into the categories of theft, disclosure, disruption, destruction, or subversion.
+Not all threats are malicious
+
+Not Every Threat is Malicious
+* Didn't expect plain human error like clicking a phishing link to count as a threat, but the damage ends up the same either way.
+
+Insider Threats
+* One of the hardest vulnerabilities to handle, the damage can be crippling and there's no amount of security which can effectively counter an insider threat.
+
+### Week 3:
