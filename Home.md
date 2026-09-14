@@ -42,26 +42,45 @@ Threat -> anything that can exploit a vulnerability to obtain, damage, or destro
 
 Vulnerability -> a weakness that can be exploited or triggered by a threat
 
-Attack -> malicious activity that happens when a threat exploits a vulnerability
-
-Adversary -> a person, group, or government intending to do harm
-
 APT -> Advanced Persistent Threat (nation-state backed, in it for the long haul)
 
 Insider Threat -> someone with authorized access who misuses it
 
-
-***
-
-
-Adversary Motivations
-* Every attack falls into the categories of theft, disclosure, disruption, destruction, or subversion.
+Adversary Motivations -> Every attack falls into the categories of theft, disclosure, disruption, destruction, or subversion.
 Not all threats are malicious
 
-Not Every Threat is Malicious
-* Didn't expect plain human error like clicking a phishing link to count as a threat, but the damage ends up the same either way.
+Not Every Threat is Malicious -> Didn't expect plain human error like clicking a phishing link to count as a threat, but the damage ends up the same either way.
 
-Insider Threats
-* One of the hardest vulnerabilities to handle, the damage can be crippling and there's no amount of security which can effectively counter an insider threat.
+Insider Threats -> One of the hardest vulnerabilities to handle, the damage can be crippling and there's no amount of security which can effectively counter an insider threat.
 
 ### Week 3:
+
+a lot of new words this week, but they are all pretty intuitive to me which is a good feeling.
+
+Terms to Remember:
+
+OSINT - Open Source Intelligence
+
+PII -> Personally Identifiable Information
+
+PHI -> Protected Health Information
+
+HIPPA -> Health Insurance Portability and Accountability Act
+
+CFAA -> Computer Fraud and Abuse Act
+
+McCumber Cube -> a 3d model for securing data, breaks it into Security Goals, Information States, and Countermeasures.
+
+Data Abstraction -> Simplifying data by stripping it down to its essential characteristics
+
+Personal Level Data -> SSN, usernames and passwords, addresses, biometrics, credit information.
+
+Data In Rest ->  Data sitting in storage (device, server, backup)
+
+Data In Transit -> Data Moving its way across a network
+
+Data in Processing -> data actively in use by an application
+
+Hashing -> one way function which turns input into a string of fixed length
+
+
