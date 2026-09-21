@@ -83,4 +83,33 @@ Data in Processing -> data actively in use by an application
 
 Hashing -> one way function which turns input into a string of fixed length
 
+### Week 4:
+
+There was a lot of overlap this week with my other courses so thankfully I was already familiar with a lot of the new content.
+
+Terms to remember:
+
+Net ID -> the beginning part of an IP address that says which network a device is on.
+
+Host ID -> whatever is left over after the Net ID, identifies the device on that network.
+
+Subnet Mask -> defines how many bits of the address are the Net ID, like /24 (8 bits remaining for Host ID).
+
+MAC Address -> unique address on every network adapter, used to get data to the right device on the local network.
+
+NIC -> Network Interface Controller, the hardware that sends the packet out onto the network and there's only one per device on the network.
+
+Default Gateway -> the local router that a packet gets sent to first.
+
+OSI Model -> a 7 layer framework for how data travels from one device to another over a network. The layers are Physical, Data Link, Network, Transport, Session, Presentation, and Application.
+
+TCP and UDP -> the protocols at the Transport layer that keep data in order.
+
+
+### Week 5:
+
+Lots of new terms this week we're getting into the basics of Cryptography 
+
+Terms to remember:
+
 
