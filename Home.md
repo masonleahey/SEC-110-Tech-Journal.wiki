@@ -112,4 +112,32 @@ Lots of new terms this week we're getting into the basics of Cryptography
 
 Terms to remember:
 
+Cryptography -> the art of writing and solving codes
+
+Cryptology -> the study of cryptography, covering making and breaking codes.
+
+Cipher -> the method/code used to disguise text
+
+Plaintext -> the original, readable text
+
+Ciphertext -> the encrypted text
+
+Authentication -> verifying a user is who they claim to be
+
+Symmetric Encryption -> one shared secret key encrypts and decrypts, fast but vulnerable
+
+Asymmetric Encryption -> uses a public/private key pair, slower but safer
+
+Public Key -> available to anyone, used to encrypt messages to the owner
+
+Private Key -> only the owner has it, used to decrypt what the public key encrypted
+
+Caesar Cipher -> shifts each letter a set number of places in the alphabet
+
+AES -> Advanced Encryption Standard, symmetric algorithm used for data at rest
+
+Certificate Authority -> trusted source that issues and signs digital certificates
+
+Digital Signature -> a "virtual fingerprint" built from certificates and hashes that provides non-repudiation
+
 
