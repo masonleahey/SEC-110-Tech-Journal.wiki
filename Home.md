@@ -126,7 +126,7 @@ Authentication -> verifying a user is who they claim to be
 
 Symmetric Encryption -> one shared secret key encrypts and decrypts, fast but vulnerable
 
-Asymmetric Encryption -> uses a public/private key pair, slower but safer
+Asymmetric Encryption -> uses a public/private key pair, slower but safer.
 
 Public Key -> available to anyone, used to encrypt messages to the owner
 
@@ -141,3 +141,26 @@ Certificate Authority -> trusted source that issues and signs digital certificat
 Digital Signature -> a "virtual fingerprint" built from certificates and hashes that provides non-repudiation
 
 
+### Week 6
+
+Terms to Remember:
+
+Integrity -> making sure data wasn't changed in transit or at rest, checked with hash functions
+
+Non Repudiation -> the sender can't deny they sent it, provided by digital signatures and certificates
+
+Cryptographic Hash Function -> a hash function that's practically impossible to reverse or find collisions in
+
+Collision -> two different inputs that produce the same hash value
+
+Pseudorandomness -> output that looks random and has no detectable pattern, even though it isn't truly random
+
+File Signature -> a file's hash used like a fingerprint to verify downloads or detect viruses and intrusions
+
+MD5 -> Message Digest 5, a 128 bit hash algorithm that's broken and not safe for cryptographic use
+
+Salting -> adding random characters to a password before it's hashed so identical passwords get different hashes
+
+Rainbow Table -> a table of precomputed hashes used to crack password hashes, which salting defends against
+
+Steganography -> hiding information inside another message or file (images, audio, video, whitespace, etc.) to avoid detection
