@@ -169,3 +169,37 @@ Steganography -> hiding information inside another message or file (images, audi
 ### Week 7
 
 Terms To Remember:
+
+Access Control:
+
+DAC: Discretionary Access Control, owner decides who can access resources
+
+MAC: Mandatory Access Control, access based on security labels/classifications
+
+RBAC: Role-Based Access Control, access based on job role
+
+ABAC: Attribute-Based Access Control, access based on attributes (location, role, time)
+
+Principle of Least Privilege: Only giving users access to what they NEED.
+
+IoT: Using internet connected devices to monitor or access physical environments
+
+**Security Types** 
+
+Perimeter: Physical barriers that protect outer access, fences, locked doors, security guards
+
+Environmental: Protects systems from natural or physical damage, fire alarms, cooling systems, backup power
+
+System Boundary: Protecting internal systems from malicious damage, like a firewall to filter transmitted packets 
+
+**Key Monitoring Tool Types**
+
+SIEM: Security Information and Event Management
+
+SOAR: Security Orchestration, Automation, and Response
+
+XDR: Extended Detection and Response
+
+
+
+
