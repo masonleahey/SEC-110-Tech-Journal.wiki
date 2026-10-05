@@ -164,3 +164,8 @@ Salting -> adding random characters to a password before it's hashed so identica
 Rainbow Table -> a table of precomputed hashes used to crack password hashes, which salting defends against
 
 Steganography -> hiding information inside another message or file (images, audio, video, whitespace, etc.) to avoid detection
+
+
+### Week 7
+
+Terms To Remember:
