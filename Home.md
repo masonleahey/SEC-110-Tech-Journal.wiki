@@ -491,5 +491,132 @@ Nonverbal - favoritism/exclusion through body language
 
 
 
+# SEC-110 Quiz 2 Review
+
+
+## 1. CIA Triad
+
+Q: Which CIA principle ensures data is accessible to authorized users when needed?
+
+A: Availability
+
+## 2. Hashing vs. Encryption
+
+Q: Explain the difference between hashing and encryption, with one real-world use for each.
+
+My answer: Encryption is a 2-way process for securing data, making it unreadable unless you provide an encryption key that converts it back to plaintext. Hashing is an irreversible 1-way process for verifying the integrity of data.
+
+Encryption use: HTTPS websites, where data is encrypted in transit between client and server.
+
+Hashing use: Storing passwords, so the server can check a password without storing it in plaintext.
+
+Key point: Hashing is one-way and makes a fixed-length digest, used for integrity (file downloads, password hashes). Encryption is reversible with a key, used for confidentiality (TLS, encrypted email).
+
+## 3. SHA-512 in Kali
+
+Q: Kali command to hash a file with SHA-512?
+
+A: sha512sum testfile.txt
+
+## 4. Interpreting an Nmap Scan
+
+Scan: 22/tcp open ssh, 80/tcp open http, 139/tcp closed netbios-ssn, 445/tcp open microsoft-ds, 3306/tcp filtered mysql
+
+My answer: Port 445 (SMB) being fully open is a big risk and should be filtered at the firewall. Port 80 is also risky since HTTP is unencrypted. It should be closed or replaced by HTTPS.
+
+Key point: Open ports are 22 (SSH), 80 (HTTP), and 445 (SMB), so review those for config and patching. "Filtered" means a firewall is blocking probes, so Nmap can't tell if the port is open or closed. Scan from inside the network or use a SYN scan (nmap -sS) to confirm.
+
+## 5. Access Control Models
+
+Discretionary Access Control (DAC): The admin decides who can access what on an individual level. Advantage: more granular control for specific or niche cases.
+
+Role-Based Access Control (RBAC): Access is determined by your job role. Advantage: everyone can share one file server, but only the HR role can open the folder with performance reviews.
+
+## 6. X.509 Digital Certificates
+
+My answer: An X.509 certificate verifies a website's authenticity and is issued by a Certificate Authority. You can check who issued it, when, and when it expires.
+
+Key point: It binds a public key to an identity (a domain or person) and holds metadata (issuer, validity) used to authenticate keys.
+
+## 7. Certificate Authorities in TLS
+
+My answer: A CA issues digital certificates to websites and vets the applicants. This adds a layer of security against lookalike phishing domains.
+
+Key point: The CA issues and signs certificates, vouching that an identity matches a public key. Clients trust the CA to validate TLS endpoints.
+
+## 8. Tool Matching
+
+john: offline password cracking using wordlists/hashes
+
+hashcat: GPU-accelerated password cracking (large-scale, faster)
+
+Social-Engineer Toolkit (SET): creating phishing campaigns
+
+Nmap: network scanning
+
+openstego: hiding/extracting data in images (steganography)
+
+dirb: brute-forcing web directories
+
+## 9. Phishing Red Flags
+
+Scenario: An email "from IT" asks you to run an attached .exe to fix VPN issues.
+
+1. The sender address looks like IT's but doesn't match on close inspection.
+
+2. IT usually wouldn't reach out first unless you submitted a ticket.
+
+3. It asks you to download and run an executable from an email.
+
+4. It uses a generic greeting ("Dear user").
+
+Other red flags: urgent/pressure language, mismatched URLs, poor grammar or spelling, requests for credentials.
+
+## 10. Verifying File Integrity
+
+My answer: Use hashing. If a site publishes a hash alongside a download, hash the downloaded file yourself. If the two match, the file wasn't altered.
+
+## 11. Kali Defaults
+
+Q: Bash and Python both come installed on base Kali. True or false?
+
+A: True
+
+## 12. HTTPS vs. HTTP
+
+My answer: HTTPS is encrypted and HTTP isn't. With HTTP, anyone sniffing the network (e.g., with Wireshark) can see traffic in plaintext, including passwords and billing info. HTTPS encrypts that traffic, so sensitive data can be sent without being easily intercepted.
+
+## 13. Confirmation Bias in Investigations
+
+My answer: Confirmation bias is when preconceived beliefs shape your decisions. An analyst convinced an attack came from outside might overlook evidence pointing to an insider threat.
+
+Key point: Analysts may favor evidence that fits their first theory and ignore contradicting data. This leads to false conclusions and missed threats.
+
+## 14. Least-Privilege Access by Job Role
+
+My answer: Use Role-Based Access Control (RBAC). Permissions are tied to roles, so HR can access HR resources but not Accounting's, and vice versa.
+
+Key point: RBAC assigns permissions by role (HR, Finance, IT), which simplifies management and enforces least privilege.
+
+## 15. Dictionary Attack Tool
+
+My answer: Use hashcat. Example: hashcat -a 0 hashfile wordlist
+
+## 16. Insights From Network Traffic
+
+Who is sending and receiving traffic
+
+What is being sent (especially if unencrypted)
+
+How much data is being sent
+
+## 17. Linux File Permissions
+
+Q: A file has -rw-r--r--. Who can edit it? What command changes permissions?
+
+My answer: The owner can read/write, and everyone else is read-only. Use chmod to change permissions (example: chmod 664 file.txt).
+
+
+
 
 
