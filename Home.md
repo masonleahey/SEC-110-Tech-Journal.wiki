@@ -201,165 +201,295 @@ SOAR: Security Orchestration, Automation, and Response
 XDR: Extended Detection and Response
 
 
-SEC 110 QUIZ 2 - QUICK REFERENCE
+**SEC 110 QUIZ 2 - QUICK REFERENCE**
 
-CIA TRIAD
+**CIA TRIAD**
+
 Confidentiality - info not disclosed to unauthorized people (encryption)
+
 Integrity - info accurate and not altered (hashing)
+
 Availability - info accessible to authorized people when needed (backups, redundancy)
+
 Authentication - proving you are who you claim
+
 Non-repudiation - proof someone did something so they can't deny it (digital signatures)
+
 MFA - 2 of 3 factors: something you know / have / are
+
 Password + security question = NOT MFA (both "know")
+
 Defense in depth - multiple layers of security so if one fails another stops the attack
 
-ENCRYPTION
+**ENCRYPTION**
+
 Plaintext - original readable text
+
 Ciphertext - encrypted/disguised text
+
 Symmetric - one shared secret key, fast, used for data at rest (AES)
+
 Asymmetric - public/private key pair, slow, no key exchange needed
+
 Encrypt with public key -> only private key can decrypt
+
 Encrypt with private key -> public key decrypts (used for signatures)
+
 Data in transit - asymmetric starts connection, then symmetric key (TLS/SSL, SSH)
+
 Atbash - reverse alphabet (A=Z, Hello = Svool)
+
 Caesar - shift letters (ROT3: C -> F)
 
-HASHING
+**HASHING**
+
 Hash - fixed-size output from any size input, one-way, checks integrity
+
 Message digest - another name for the hash output
+
 Preimage resistant - can't reverse a hash to get the input
+
 Collision resistant - two inputs can't produce the same hash
+
 Hashing vs encryption - hashing is one-way with no key, encryption is reversible with a key
+
 Salt - random string added to password before hashing, stops rainbow tables
+
 Rainbow table - precomputed hashes used to crack passwords
+
 Uses - password storage, file integrity checks, digital signatures, virus detection
 
-ALGORITHMS
+**ALGORITHMS**
+
 MD5 - 128-bit, 32 hex chars, broken/insecure
+
 SHA-1 - 160-bit, 40 hex chars, deprecated (NSA/NIST 1993)
+
 SHA-256 - 256-bit, 64 hex chars, current standard (SHA-2 family, 2001)
 
-DIGITAL SIGNATURES & CERTIFICATES
+**DIGITAL SIGNATURES & CERTIFICATES**
+
 Digital signature - hash of message encrypted with sender's PRIVATE key, verified with sender's PUBLIC key
+
 Signature provides - integrity + authenticity + non-repudiation
+
 Digital certificate - file that verifies identity of a user/device/website, contains public key
+
 Certificate Authority (CA) - trusted third party that issues and signs certificates
+
 X.509 - standard format for digital certificates
+
 Cert contents - subject, issuer (CA), validity period, public key, serial number, fingerprints, chain of trust
+
 Chain of trust - Root CA -> Intermediate CA -> site certificate
+
 TLS - Transport Layer Security, encrypts web traffic, replaced SSL
+
 HTTP - plaintext, no cert, port 80
+
 HTTPS - encrypted with TLS, uses cert, port 443
 
-ACCESS CONTROL
+**ACCESS CONTROL**
+
 AAA - Authentication (who are you), Authorization (what can you do), Accounting (logging)
+
 DAC - Discretionary, OWNER decides access (sharing a Google Doc)
+
 MAC - Mandatory, based on security labels/clearance (Top Secret files)
+
 RBAC - Role-Based, based on job role (teacher sees gradebook, student can't)
+
 ABAC - Attribute-Based, based on attributes like location/time/device (company wifi during work hours)
+
 Least privilege - only give the access needed for the job
 
-LINUX PERMISSIONS
+**LINUX PERMISSIONS**
+
 ls -l shows permissions like -rwxr-xr--
+
 First char: - = file, d = directory
+
 Three sets: owner | group | others
+
 r = read = 4, w = write = 2, x = execute = 1
+
 7 = rwx, 6 = rw-, 5 = r-x, 4 = r--, 0 = ---
+
 chmod 755 = rwxr-xr-x
+
 chmod 644 = rw-r--r--
+
 chmod 777 = everyone full access (insecure)
+
 chmod +x file - makes a script executable (required to run it)
+
 chown user:group file - changes owner
+
 sudo - run a command with admin privileges
+
 sudo su - - become root
+
 whoami - shows current user
+
 useradd / adduser / passwd / userdel - manage users
+
 /etc/shadow - where password hashes are stored
 
-PASSWORD CRACKING
+**PASSWORD CRACKING**
+
 John the Ripper - open source password hash cracker in Kali, CPU-based, auto-detects hash type
+
 John modes - single, wordlist (dictionary), incremental (brute force)
+
 John example - john --wordlist=rockyou.txt hashes.txt
+
 Hashcat - GPU-accelerated cracker, very fast, must specify hash type
+
 Hashcat -m = hash type (0 = MD5, 100 = SHA-1, 1400 = SHA-256)
+
 Hashcat -a = attack mode (0 = dictionary, 3 = brute force)
+
 Dictionary attack - tries words from a wordlist
+
 Brute force - tries every combination
+
 Defenses - long complex passwords, salting, MFA, account lockout
 
-STEGANOGRAPHY
+**STEGANOGRAPHY**
+
 Steganography - hiding a message inside another file so nobody knows it exists
+
 Steg vs encryption - steg hides THAT a message exists, encryption hides WHAT it says
+
 LSB - least significant bit, common way to hide data in image pixels
+
 OpenStego - free open source steg tool, hides data in images, can password protect it, also does watermarking
 
-NMAP
+**NMAP**
+
 Nmap - scans for hosts, open ports, services, versions, and OS
+
 Default scan - top 1000 TCP ports
+
 -sS - TCP SYN stealth scan (half-open, needs sudo)
+
 -sT - TCP connect scan (full handshake)
+
 -sV - service/version detection
+
 -O - OS detection (needs sudo)
+
 -v - verbose
+
 -p - specify ports (-p 22,80 or -p 1-5000 or -p- for all)
+
 Port states - open, closed, filtered
+
 nc -lp 4000 - netcat opens a listening port
 
-WIRESHARK
+**WIRESHARK**
+
 Wireshark - captures/sniffs network traffic and shows packet headers
+
 Saves captures as .pcap files
+
 Can filter by protocol, host, port (http, dns, icmp, tcp.port == 80)
+
 Follow TCP Stream - read a full conversation
+
 HTTP/FTP/Telnet - plaintext, passwords visible in Wireshark
+
 HTTPS/SSH - encrypted, unreadable
+
 Packet sniffing - a passive attack
 
-NETWORK SEGMENTATION
+**NETWORK SEGMENTATION**
+
 Segmentation - splitting a network into isolated zones to limit attacker movement and contain breaches
+
 DMZ - separates public-facing servers from the private network
+
 VLAN - virtual network isolation on the same switch
+
 Subnetting - limits broadcast domains and access
+
 Firewall types - packet filtering, stateful inspection, application layer
+
 IDS - signature-based (known patterns) vs anomaly-based (unusual behavior)
+
 Passive attacks - sniffing, traffic analysis
+
 Active attacks - DoS/DDoS, IP spoofing, session hijacking, man-in-the-middle
 
-PORTS
+**PORTS**
+
 21 - FTP (insecure file transfer)
+
 22 - SSH (secure remote login)
+
 23 - Telnet (insecure remote login)
+
 25 - SMTP (email)
+
 53 - DNS
+
 80 - HTTP
+
 443 - HTTPS
+
 445 - SMB (Windows file sharing, WannaCry target)
+
 3306 - MySQL (database)
+
 3389 - RDP (remote desktop)
+
 Secure swaps - HTTP->HTTPS, Telnet->SSH, FTP->SFTP
 
-PHISHING INDICATORS
+**PHISHING INDICATORS**
+
 Phishing - fake emails/sites to steal info (social engineering)
+
 Spear phishing - targeted at a specific person
+
 Whaling - targets executives
+
 Smishing - SMS, Vishing - voice calls
+
 Red flags - urgency/threats, mismatched or look-alike sender domain, link doesn't match when hovered, generic greeting, unexpected attachments, asks for passwords/payment/gift cards, spelling errors, too good to be true
+
 Response - don't click, verify another way, report it
 
-CONFIRMATION BIAS & OTHER BIASES
+**CONFIRMATION BIAS & OTHER BIASES**
+
 Confirmation bias - looking for/interpreting info that supports what you already believe, ignoring the rest (tunnel vision)
+
 Security example - analyst ignores evidence that contradicts their first theory
+
 Fix - look for evidence that disproves you, get a second opinion
+
 Motivational - your goals shape your conclusions
+
 Affinity - drawn to people with shared connections
+
 Halo/Horns - one good or bad trait shapes your whole opinion
+
 Similarity - surround yourself with people like you
+
 Contrast - judging by comparison/stereotype not actual skill
+
 Attribution - blaming external factors (traffic made me late)
+
 Appearance - judging by looks/dress
+
 Conformity - going along with the group
+
 Cognitive - irrational thinking (flying feels more dangerous than driving)
+
 Media - outlet shows only one side
+
 Nonverbal - favoritism/exclusion through body language
+
+
 
 
 
